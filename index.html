@@ -1,0 +1,131 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Triviss Diecast | Premium Hot Wheels Store</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;700&family=Playfair+Display:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <nav>
+        <div class="logo">
+            TRIVISS <span>DIECAST</span>
+        </div>
+        <ul>
+            <li><a href="#">Home</a></li>
+            <li><a href="#">Catalog</a></li>
+            <li><a href="#">Special Edition</a></li>   
+            <li><a href="https://wa.me/6285336663936" target="_blank">Contact</a></li>
+        </ul>
+    </nav>
+
+    <header class="hero">
+        <div class="hero-content">
+            <h1>Exclusive Collections</h1>
+            <p>Membawa adrenalin lintasan balap ke dalam genggaman Anda.</p>
+            <a href="#catalog" class="btn-main">Lihat Koleksi</a>
+        </div>
+    </header>
+
+    <section id="catalog" class="catalog">
+        <h2 class="section-title">New Arrivals</h2>
+        <div class="product-grid">
+            
+            <div class="product-card">
+                <div class="badge">Promo Bundling</div>
+                <div class="img-placeholder">
+                   <img src="https://i.ibb.co.com/2YRSctnS/IMG-20260417-WA0549.jpg"> 
+                </div>
+                <div class="product-info">
+                    <h3>Porsche NEON,RX-7</h3>
+                    <p class="price">Rp 95.000</p>
+                    <button class="btn-buy" onclick="orderWA('Porsche NEON, RX-7','95.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Murah Meriah</div>
+                <div class="img-placeholder">
+                    <img src="https://i.ibb.co.com/sp7gDYGx/IMG-20260417-WA0548.jpg"> 
+                </div>
+                <div class="product-info">
+                    <h3>'64 Impala,Porsche Taycan,Lambo Hot ones</h3>
+                    <p class="price">Rp 130.000</p>
+                    <button class="btn-buy" onclick="orderWA('Impala + Taycan + Lambo','130.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Hot items</div>
+                <div class="img-placeholder">
+                    <img src="https://i.ibb.co.com/G3thVmNv/IMG-20260417-WA0547.jpg"> 
+                </div>
+                <div class="product-info">
+                    <h3>ferrari 365,'67 Ford GT40'</h3>
+                    <p class="price">Rp 110.000</p>
+                    <button class="btn-buy" onclick="orderWA('Ferrari 365 + GT40','110.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Fast Furious</div>
+                <div class="img-placeholder">
+                     <img src="https://i.ibb.co.com/84QXXvSD/IMG-20260417-WA0546.jpg">
+                </div>
+                <div class="product-info">
+                    <h3>Silvia S13, Chevy Silverado</h3>
+                    <p class="price">Rp 100.000</p>
+                    <button class="btn-buy" onclick="orderWA('Silvia S13 + Silverado','100.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Hot items</div>
+                <div class="img-placeholder">
+                    <img src="https://i.ibb.co.com/ycHPqhWR/IMG-20260417-WA0550.jpg">
+                </div>
+                <div class="product-info">
+                    <h3>Raijin Express,BMW 3.0 CLS</h3>
+                    <p class="price">Rp 95.000</p>
+                    <button class="btn-buy" onclick="orderWA('Raijin Express + BMW CLS','95.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+            <div class="product-card">
+                <div class="badge">Promo take all</div>
+                <div class="img-placeholder">
+                    <img src="https://i.ibb.co.com/27FpWWYB/IMG-20260418-WA0308.jpg">
+                </div>
+                <div class="product-info">
+                    <h3>Take All</h3>
+                    <p class="price">Rp 500.000</p>
+                    <button class="btn-buy" onclick="orderWA('Take All Bundle','500.000')">Tambah ke Keranjang</button>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <footer>
+        <p>&copy; 2026 Triviss Diecast. Driven by Passion.</p>
+    </footer>
+
+    <!-- SCRIPT WA -->
+    <script>
+        function orderWA(nama, harga) {
+            let nomor = "6285336663936";
+
+            let pesan = `Halo kak, saya mau tanya:\n\n` +
+                        `Produk: ${nama}\n` +
+                        `Harga: Rp ${harga}\n\n` +
+                        `Apakah ini masih ada?`;
+
+            let url = `https://wa.me/${nomor}?text=${encodeURIComponent(pesan)}`;
+            window.open(url, '_blank');
+        }
+    </script>
+
+</body>
+</html> 
